@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "readme-pages",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  // https://readme-pages.<계정 서브도메인>.workers.dev 로 배포
+  "workers_dev": true,
+  // 어떤 에이전트가 어떤 경로를 가져갔는지 대시보드(Workers Logs)와 `wrangler tail`로 확인
+  "observability": { "enabled": true }
+}
